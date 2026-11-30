@@ -18,3 +18,4 @@ print(mohamamd.readArticles())  # mohammad can read all articles
 
 # استفاده از رفتار گت یوزربرثدیت برای نمونه ایجاد شده از کلاس:
 print(mohamamd.getUserBirthDate())  # 1996
+
