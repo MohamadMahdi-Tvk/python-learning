@@ -23,7 +23,8 @@ class User:
         # print(cls) # <class '__main__.User'> => اگر خود کلاس را پرینت کنیم
         print(f"there are currently {cls.activeUsers} active users")
         
-    # یک کلاس متد برای زمانی که 
+    # یک کلاس متد، برای زمانی که یک نام و نام خانوادگی از طریق خود کلاس به متد ارسال کنیم
+    # و سپس خودش میاد رشته ها را جدا می کند، سپس یک نمونه از یوزر در قسمت ریترن یوزر می سازد و بر میگرداند
     @classmethod
     def from_string(User, string_data):
         # روش اول:
