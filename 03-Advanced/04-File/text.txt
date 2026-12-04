@@ -1,0 +1,2 @@
+this is text from mode w
+this is new text from mode a
